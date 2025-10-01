@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-Element and Pseudo-Class Selectors</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .example {
+            background-color: #f9f9f9;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        /* 1. :hover */
+        .hover-example a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        /* 2. :link */
+        .link-example a:link {
+            color: blue;
+            text-decoration: none;
+        }
+
+        /* 3. :active */
+        .active-example a:active {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* 4. :first-child */
+        .first-child-example li:first-child {
+            background-color: yellow;
+        }
+
+        /* 5. :visited */
+        .visited-example a:visited {
+            color: purple;
+        }
+
+        /* 6. :first-line */
+        .first-line-example p::first-line {
+            font-weight: bold;
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pseudo-Class and Pseudo-Element Selectors</h1>
+
+    <!-- 1. :hover -->
+    <div class="section">
+        <h2>1. :hover</h2>
+        <p>The <code>:hover</code> pseudo-class applies styles when the user hovers over an element with a pointer (e.g., mouse).</p>
+        <div class="example hover-example">
+            <p>Hover over this link: <a href="#">Hover Me</a></p>
+        </div>
+    </div>
+
+    <!-- 2. :link -->
+    <div class="section">
+        <h2>2. :link</h2>
+        <p>The <code>:link</code> pseudo-class targets unvisited links (anchor tags with an <code>href</code> attribute).</p>
+        <div class="example link-example">
+            <p>Click this link: <a href="https://example.com">Unvisited Link</a></p>
+        </div>
+    </div>
+
+    <!-- 3. :active -->
+    <div class="section">
+        <h2>3. :active</h2>
+        <p>The <code>:active</code> pseudo-class applies styles to an element while it is being activated (e.g., during a mouse click).</p>
+        <div class="example active-example">
+            <p>Click and hold this link: <a href="#">Active Link</a></p>
+        </div>
+    </div>
+
+    <!-- 4. :first-child -->
+    <div class="section">
+        <h2>4. :first-child</h2>
+        <p>The <code>:first-child</code> pseudo-class targets the first child element of its parent.</p>
+        <div class="example first-child-example">
+            <ul>
+                <li>First Item (Highlighted)</li>
+                <li>Second Item</li>
+                <li>Third Item</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 5. :visited -->
+    <div class="section">
+        <h2>5. :visited</h2>
+        <p>The <code>:visited</code> pseudo-class applies styles to links that the user has visited (based on browser history).</p>
+        <div class="example visited-example">
+            <p>Visit this link: <a href="https://example.com">Link (visit to see effect)</a></p>
+        </div>
+    </div>
+
+    <!-- 6. :first-line -->
+    <div class="section">
+        <h2>6. :first-line</h2>
+        <p>The <code>::first-line</code> pseudo-element styles the first line of text in an element, regardless of content length.</p>
+        <div class="example first-line-example">
+            <p>This is a paragraph with multiple lines. The first line will be styled differently. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+    </div>
+</body>
+</html>
